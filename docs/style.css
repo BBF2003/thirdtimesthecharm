@@ -218,9 +218,10 @@ h1 {
     max-width: none;
   }
 
-  .home .nav-item > a,
-  .home .nav-item > span {
+  .nav-item > a,
+  .nav-item > span {
     padding: 0.25rem 0;
+    font-size: 0.875rem;
   }
 
   body {
@@ -239,8 +240,8 @@ h1 {
 
   .nav-item > a,
   .nav-item > span {
-    padding: 0.4rem 0;
-    font-size: 1.05rem;
+    padding: 0.25rem 0;
+    font-size: 0.875rem;
   }
 
   .dropdown {
