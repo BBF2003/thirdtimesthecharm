@@ -175,8 +175,16 @@ h1 {
 }
 
 .cv-link {
-  margin: 40vh 0 0;
+  margin: 8vh 0 0;
   font-weight: normal;
+}
+
+.cv-link a,
+.cv-link a:link,
+.cv-link a:visited,
+.cv-link a:hover,
+.cv-link a:active {
+  color: #0000EE;
 }
 
 .cv {
@@ -264,7 +272,7 @@ h1 {
   }
 
   .cv-link {
-    margin-top: 20vh;
+    margin-top: 5vh;
   }
 
   body {
