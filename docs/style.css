@@ -218,10 +218,9 @@ h1 {
     max-width: none;
   }
 
-  .nav-item > a,
-  .nav-item > span {
+  .home .nav-item > a,
+  .home .nav-item > span {
     padding: 0.25rem 0;
-    font-size: 0.875rem;
   }
 
   body {
@@ -240,11 +239,53 @@ h1 {
 
   .nav-item > a,
   .nav-item > span {
-    padding: 0.25rem 0;
-    font-size: 0.875rem;
+    padding: 0.4rem 0;
+    font-size: 1.05rem;
   }
 
   .dropdown {
     min-width: 160px;
+  }
+}
+
+/* Match the homepage typography across every page. */
+.nav-item > a,
+.nav-item > span,
+.dropdown a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.875rem;
+  font-weight: bold;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+/* Only the descriptive copy on NOT DAMAGED / DAMAGED / DESTROYED
+   is sentence case, un-underlined, and more tightly spaced. */
+.project-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.2;
+  font-weight: normal;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.project-text p,
+.project-text li,
+.project-text a {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: normal;
+  text-decoration: none;
+  text-transform: none;
+}
+
+@media (max-width: 700px) {
+  .nav-item > a,
+  .nav-item > span,
+  .dropdown a {
+    font-size: 0.875rem;
+    line-height: normal;
   }
 }
