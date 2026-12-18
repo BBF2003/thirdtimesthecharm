@@ -154,6 +154,25 @@ h1 {
   font-weight: normal;
 }
 
+.about-info {
+  text-transform: none;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.about-info p {
+  margin: 0 0 0.25rem;
+}
+
+.about-info a,
+.about-info a:link,
+.about-info a:visited,
+.about-info a:hover,
+.about-info a:active {
+  color: #0000EE;
+  font-weight: normal;
+}
+
 .home-image {
   display: block;
   max-width: min(100%, 640px);
