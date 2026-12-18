@@ -114,23 +114,66 @@ h1 {
 }
 
 .slideshow {
-  flex: none;
-  width: min(100%, calc(min(60vh, 100vh - 220px) * 1.5));
+  grid-area: slides;
+  width: 100%;
 }
 
 .project {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, calc(min(60vh, 100vh - 220px) * 1.5)) minmax(220px, 440px);
+  grid-template-rows: 1fr auto auto;
+  grid-template-areas: "slides dims" "slides text" "controls .";
+  column-gap: 2rem;
+  align-items: end;
+}
+
+.project .slide-controls {
+  grid-area: controls;
+  align-self: start;
 }
 
 .project-text {
-  flex: 1 1 300px;
-  max-width: 440px;
+  grid-area: text;
   line-height: 1.2;
   font-weight: normal;
   text-transform: none;
+}
+
+.dims {
+  grid-area: dims;
+  font-weight: normal;
+  text-transform: none;
+  line-height: 1.2;
+}
+
+.dims p {
+  margin: 0 0 0.75rem;
+}
+
+.project > .project-text {
+  margin-top: 2.5rem;
+}
+
+.project-text > :last-child,
+.dimensions li:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+  .project {
+    grid-template-columns: minmax(0, calc(min(60vh, 100vh - 220px) * 1.5));
+    grid-template-rows: none;
+    grid-template-areas: "slides" "controls" "text" "dims";
+    row-gap: 1.5rem;
+  }
+
+  .project > .project-text {
+    margin-top: 0;
+  }
+
+  .project .slide-controls {
+    margin-top: -0.5rem;
+  }
 }
 
 .project-text p {
@@ -265,6 +308,16 @@ h1 {
 
   .covers {
     grid-template-columns: 1fr;
+  }
+
+  .project {
+    grid-template-columns: 1fr;
+    grid-template-areas: "slides" "controls" "text" "dims";
+    row-gap: 1.5rem;
+  }
+
+  .project .slide-controls {
+    margin-top: -0.5rem;
   }
 
   .project-text {
